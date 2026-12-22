@@ -13,7 +13,7 @@ allowed to be empty.
 <P/>
 
 The indeterminates may be specified in one of multiple ways:
-* <A>indets</A> may be a list of strings, where each strings is the name of an indeterminate.
+* <A>indets</A> may be a list of strings, where each string is the name of an indeterminate.
 * <A>indets</A> may be a string such as <C>"x1..4,y1..6"</C>. TODO: 
 <P/>
 
@@ -110,7 +110,7 @@ gap> SI_deg(f);
 <Func Name="SI_gcd" Arg="a,b" Label="for two Singular polynomials"/>
 <Description>
 	
-  Compute the greatest common divisor of the two polynomial <A>a</A>
+  Compute the greatest common divisor of the two polynomials <A>a</A>
   and <A>b</A>.
   
 </Description>

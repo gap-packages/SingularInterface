@@ -511,7 +511,7 @@ Sect="Chapter_Introduction_Section_The_noncommutative_subsystems_Plural_and_SCA"
 
 The matrix <A>std</A> is assumed to be the output of <C>SI_std</C> and
 the number of rows of <A>mat</A> and <A>std</A> must coincide.  The
-output is a matrix having the same shape as <A>mat</A>.  It columns
+output is a matrix having the same shape as <A>mat</A>.  Its columns
 are the reductions of the columns of <A>mat</A> modulo those of
 <A>std</A>.
 
@@ -583,7 +583,7 @@ x0, x1*x3,
 <Description>
 
 The number of rows of the matrices <A>mat</A> and <A>rel</A> must coincide.
-The procedures returns the column syzygies of <A>mat</A> modulo the columns of <A>rel</A>.
+The procedure returns the column syzygies of <A>mat</A> modulo the columns of <A>rel</A>.
 <P/>
 
 This holds for commutative rings.  For noncommutative rings provided
