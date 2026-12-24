@@ -33,7 +33,7 @@ instructions should get you going.
 3. Compile Singular by running
      ./makesingular
 
-4. Now we turn to SingularInterface. As first step, you need to setup
+4. Now we turn to SingularInterface. As a first step, you need to set up
    its build system. To do this, run this command:
 
    ./autogen.sh
